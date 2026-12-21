@@ -1,0 +1,11 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales de Office y LibreOffice
+~$*
+.~lock.*
+
+# Configuración local de Claude
+.claude/settings.local.json
